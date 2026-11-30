@@ -1,0 +1,11 @@
+{
+    "build":  51,
+    "version":  "1.0.0",
+    "notes":  "New: Payments. Keep each invoice from the accounting program on the client, send it, add follow-up notes with promised dates, record payments (instalments too) and see what is paid and not paid each month. Commission report: payments received between two dates, with the total, as a spreadsheet.",
+    "required":  true,
+    "windows":  {
+                    "file":  "Sails-Windows-51.zip",
+                    "size":  15401444,
+                    "sha256":  "d311dbc957a69796aa2d12a7e2a7b98cab3d9b79477f656440372f7ac55f10b6"
+                }
+}
